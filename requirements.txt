@@ -1,0 +1,31 @@
+# ClassPulse AI v2 - Complete Professional Stack
+
+# Microsoft Foundry Agent SDK
+azure-ai-projects>=2.12.1
+azure-identity>=1.19.0
+openai>=2.0.0
+
+# FastAPI Backend + File Uploads
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.18
+
+# PostgreSQL Database (pgAdmin compatible)
+sqlalchemy>=2.0.36
+psycopg[binary]>=3.2.0
+
+# MCP Tool Server (Model Context Protocol)
+mcp>=1.2.0
+
+# Data, Excel/CSV & PDF Report Generation
+pandas>=2.2.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+reportlab>=4.0.0
+
+# Streamlit Professional Dashboard
+streamlit==1.65.0
+requests>=2.31.0
+
+# Environment Secrets (.env)
+python-dotenv>=1.0.0

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 200" fill="none" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#eff5ff"/><stop offset="1" stop-color="#e2eeff"/></linearGradient>
+  <g id="tree" stroke="#b0cafa" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 72c-13 1-19-4-18-16-5-8-1-17 2-21C-17 16-8 0-1 0c9 0 16 16 16 25 6 7 7 17 5 22 8 18-5 26-20 25Z" fill="#dceaff"/>
+    <path d="M1 100 0 25M0 59l11-16M0 48l-8-11M0 66l-10-10"/>
+  </g>
+  <g id="pop"><path d="M0 80C-22 80-6 0 0 0S20 80 0 80" fill="#e8f1ff" stroke="#bdd3fb"/><path d="M0 95V35" stroke="#bdd3fb"/></g>
+  <g id="pair" fill="#e2edff" stroke="#afc9f4" stroke-width="1.1"><path d="M0 0h7v16H0zM13 0h7v16h-7z"/><path d="M0 7h7m6 0h7"/></g>
+  <path id="bird" d="M0 0q7-1 11 6 3-7 10-8" stroke="#9fbff3" fill="none" stroke-width="1.6" stroke-linecap="round"/>
+  <g id="bush" fill="#dbe9ff" stroke="#bcd3fe">
+   <path d="M0 32C-8 23 0 15 7 16c2-8 11-11 17-7 7-16 27-10 28 4 15-3 21 9 16 18"/>
+   <path d="M31 34V15m0 15-9-8m9 4 8-8"/>
+  </g>
+ </defs>
+ <g opacity=".75">
+  <path d="M0 119q85-41 192 3T387 155q145-14 180 45H0M1280 81c-150-12-205 76-353 75q-182-3-229 44h582" fill="url(#mist)"/>
+  <path d="M0 119q85-41 192 3T387 155q145-14 180 45M1280 81c-150-12-205 76-353 75q-182-3-229 44" stroke="#cadffe"/>
+  <path d="M295 198c125-29 230-37 327-11q51 14 201 5 74-3 174-40 116-41 283-14v63H295Z" fill="#ecf4ff" stroke="#d6e6ff"/>
+ </g>
+ <use xlink:href="#tree" transform="translate(42 65) scale(1.25)"/>
+ <use xlink:href="#pop" transform="translate(286 91) scale(.95)"/>
+ <use xlink:href="#tree" transform="translate(253 101) scale(.85)"/>
+ <use xlink:href="#pop" transform="translate(304 116) scale(.6)"/>
+ <g stroke="#adc8f8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35">
+  <path d="M61 105h169v73H61Z" fill="#f3f8ff"/>
+  <path d="m54 107 15-26h148l19 26H54Z" fill="#d4e5ff"/>
+  <path d="M63 137h167M67 87h154M60 99h169"/>
+  <g>
+    <use xlink:href="#pair" x="72" y="114"/><use xlink:href="#pair" x="99" y="114"/>
+    <use xlink:href="#pair" x="172" y="114"/><use xlink:href="#pair" x="199" y="114"/>
+    <use xlink:href="#pair" x="72" y="144"/><use xlink:href="#pair" x="99" y="144"/>
+    <use xlink:href="#pair" x="172" y="144"/><use xlink:href="#pair" x="199" y="144"/>
+  </g>
+  <path d="M127 100V56h38v44" fill="#eff6ff"/>
+  <path d="M146 33V9q11 5 21 1v12q-10 4-21-1M124 57l22-26 22 26Z" fill="#c8deff"/>
+  <path d="M127 62h38"/>
+  <circle cx="146" cy="76" r="10" fill="white"/><path d="M146 69v7l5 3"/>
+  <path d="M121 110l25-17 25 17v66h-50Z" fill="#fbfdff"/>
+  <path d="M115 113l31-23 31 23h-62ZM130 108l16-12 16 12Z" fill="#daeaff" fill-rule="evenodd"/>
+  <path d="M128 119v50m36-50v50M122 119h49m-50 49h50"/>
+  <path d="M135 168v-30c0-16 23-16 23 0v30Z" fill="#dceaff"/>
+  <path d="M135 139h23m-12 0v29m-29 4h57m-60 4h64"/>
+ </g>
+ <use xlink:href="#bush" x="-7" y="147"/><use xlink:href="#bush" x="35" y="159"/><use xlink:href="#bush" x="174" y="159"/><use xlink:href="#bush" x="299" y="149"/>
+ <path d="M0 171q39 6 94 6c176 0 177-18 282-8 65 6 88 15 136 31H0Z" stroke="#c1d8fe" fill="#e1eeff"/>
+ <path d="M0 185q222 21 366-16" stroke="#c6dcfe"/>
+ <use xlink:href="#bird" transform="translate(229 47) scale(.75) rotate(-16)"/><use xlink:href="#bird" transform="translate(262 61) scale(.54) rotate(5)"/>
+ <use xlink:href="#bird" transform="translate(1014 90) scale(.9) rotate(10)"/><use xlink:href="#bird" transform="translate(1046 66) scale(.65) rotate(-10)"/><use xlink:href="#bird" transform="translate(975 112) scale(.55)"/>
+ <use xlink:href="#tree" transform="translate(1103 81) scale(1.07)"/><use xlink:href="#pop" transform="translate(1148 66) scale(1.3)"/>
+ <use xlink:href="#tree" transform="translate(1216 28) scale(1.52)"/><use xlink:href="#tree" transform="translate(1271 65) scale(1.2)"/>
+ <use xlink:href="#pop" transform="translate(1067 113) scale(.69)"/>
+ <use xlink:href="#bush" x="1132" y="143"/><use xlink:href="#bush" x="1023" y="161"/><use xlink:href="#bush" x="1204" y="136"/>
+ <path d="M781 200q121-45 250-30 112 6 249-18v48" fill="#dfeeff" stroke="#c0d8fd"/>
+ <path d="M889 200q247-62 391-29v29" fill="#e7f2ff" stroke="#c4dafe"/>
+</svg>
